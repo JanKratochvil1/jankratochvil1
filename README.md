@@ -1,7 +1,7 @@
 ## 🚀 Projects
 
 - 🎨 [Pixly.app](https://pixly.app) – AI photo & video generator  
-- 🏷️ [StickerMakerAI.com](https://stickermakerai.com) – Custom AI sticker generator  
+- 📝 [NotepadOne.com](https://notepadone.com) – Free online privacy first notepad
 
 See more at 🌐 [jankratochvil.dev](https://jankratochvil.dev)
 
