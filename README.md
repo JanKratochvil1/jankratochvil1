@@ -1,9 +1,10 @@
 ## 🚀 Projects
 
-- 🎨 [Pixly.app](https://pixly.app) – AI photo & video generator  
-- 📝 [NotepadOne.com](https://notepadone.com) – Free online privacy first notepad
+- 🏠 [Pixly](https://pixly.app) – AI visuals for real estate: virtual staging, property videos, floor plans and 3D home scans
+- 📍 [TuLugar](https://tulugar.com) – Open real estate platform for Latin America
+- 🧊 [Buildly](https://buildly.studio) – Your app, built on subscription
 
-See more at 🌐 [jankratochvil.dev](https://jankratochvil.dev)
+See more at 🌐 [jkratochvil.dev](https://jkratochvil.dev) · [LinkedIn](https://www.linkedin.com/in/jankratochvil1/)
 
 ---
 
